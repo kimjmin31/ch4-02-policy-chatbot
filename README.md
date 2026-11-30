@@ -32,7 +32,13 @@ curl -X POST http://127.0.0.1:8000/v1/chatbot/documents/index -H "Content-Type: 
   -d '{"file_path": "data/hr_policy.txt", "doc_id": "hr_policy_2026", "department": "인사팀", "chunk_size": 500, "chunk_overlap": 50}'
 ```
 
-![증분 인덱싱](docs/images/incremental-index.png)
+1차 호출 — 신규 청크 적재
+
+![증분 인덱싱 1차](docs/images/incremental-index-1.png)
+
+2차 호출 — 해시가 같아 스킵
+
+![증분 인덱싱 2차](docs/images/incremental-index-2.png)
 
 ### 3. 출처 표기 질의응답
 
