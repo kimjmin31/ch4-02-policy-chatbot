@@ -1,0 +1,36 @@
+[project]
+name = "ch4-02-policy-chatbot"
+version = "0.1.0"
+description = "CH4 과제 2 - 임베딩을 이용한 사내 규정 챗봇 시스템"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.1.0",
+    "fastapi>=0.162.2",
+    "langchain>=1.4.9",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.7.6",
+    "langchain-openai>=1.7.4",
+    "langchain-postgres>=0.0.19",
+    "langchain-text-splitters>=1.1.3",
+    "psycopg[binary,pool]>=3.3.8",
+    "pydantic>=2.14.3",
+    "pypdf>=7.0.0",
+    "python-dotenv>=1.2.4",
+    "ragas>=0.4.3",
+    "rank-bm25>=0.2.2",
+    "uvicorn>=0.54.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
